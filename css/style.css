@@ -46,3 +46,227 @@ html,
 body {
     font-family: 'Quicksand', sans-serif
 }
+
+.container {
+    padding-left: 1rem;
+    padding-right: 1rem;
+    box-sizing: border-box;
+}
+
+header h1 {
+    font-size: clamp(2.5rem, 6vw, 6rem);
+}
+
+header p {
+    font-size: clamp(1.1rem, 2.2vw, 2.5rem);
+}
+
+.video-row {
+    display: flex;
+    justify-content: center;
+    align-items: stretch;
+    gap: 1.25rem;
+    width: min(100%, 980px);
+    margin: 3rem auto 4rem;
+    padding: 0 1rem;
+}
+
+.video-col {
+    flex: 1;
+    max-width: 300px;
+}
+
+.video-container {
+    position: relative;
+    width: 100%;
+    aspect-ratio: 9 / 16;
+    overflow: hidden;
+    border-radius: 12px;
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.12);
+}
+
+.video-container iframe {
+    width: 100%;
+    height: 100%;
+    border: 0;
+}
+
+.instagram-col {
+    display: flex;
+    align-items: stretch;
+    justify-content: center;
+    min-height: 100%;
+}
+
+.instagram-media {
+    width: 100% !important;
+    max-width: 100% !important;
+    min-width: 0 !important;
+    height: 100% !important;
+    margin: 0 !important;
+    border-radius: 12px !important;
+    overflow: hidden !important;
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.12) !important;
+}
+
+@media (max-width: 700px) {
+    .video-row {
+        flex-direction: column;
+        align-items: center;
+        width: 100%;
+    }
+
+    .video-col {
+        width: 100%;
+        max-width: 100%;
+    }
+
+    .instagram-col {
+        position: relative;
+        width: 100%;
+        max-width: 100% !important;
+        aspect-ratio: 9 / 16;
+        overflow: hidden;
+        border-radius: 12px;
+    }
+
+    .instagram-media {
+        position: absolute;
+        top: 0;
+        left: 0;
+        width: 100% !important;
+        height: 100% !important;
+        max-width: none !important;
+        min-width: 0 !important;
+        transform: scale(1.5);
+        transform-origin: top center;
+    }
+}
+
+.profile {
+    display: flex;
+    align-items: flex-start;
+    justify-content: center;
+    gap: 2rem;
+    max-width: 900px;
+    margin: 2rem auto;
+    padding: 0 1rem;
+}
+
+.profile-image {
+    width: 220px;
+    height: 220px;
+    object-fit: cover;
+    border-radius: 50%;
+    background: #e9e9e9;
+    border: 1px solid #d9d9d9;
+}
+
+.profile-text {
+    flex: 1;
+    max-width: 500px;
+    padding-top: 1rem;
+}
+
+.profile-text h2 {
+    margin-top: 0;
+    margin-bottom: 0.5rem;
+}
+
+.profile-text p {
+    margin-bottom: 0.5rem;
+}
+
+/* SVG Scroll Reveal Section */
+.svg-scroll-reveal {
+    position: relative;
+    margin: 4rem auto 5rem;
+    max-width: 1000px;
+    min-height: 220vh;
+    padding-bottom: 2rem;
+}
+
+.svg-scroll-reveal h2 {
+    text-align: center;
+    margin-bottom: 2rem;
+}
+
+.svg-frame {
+    position: sticky;
+    top: 72px;
+    width: 100%;
+    background: #fafafa;
+    border-radius: 12px;
+    box-shadow: 0 8px 22px rgba(0, 0, 0, 0.08);
+    overflow: hidden;
+    min-height: 960px;
+}
+
+.svg-frame object {
+    display: block;
+    width: 100%;
+    height: 960px;
+    aspect-ratio: 3570.08 / 5415.99;
+    background: #fafafa;
+}
+
+@media (max-width: 768px) {
+    .svg-scroll-reveal {
+        min-height: 180vh;
+        padding: 0 1rem 1.5rem;
+    }
+
+    .svg-frame {
+        top: 24px;
+        min-height: 760px;
+    }
+
+    .svg-frame object {
+        height: 760px;
+    }
+}
+
+.scrolly-svg {
+    width: 100%;
+    height: auto;
+    max-width: 100%;
+    display: block;
+}
+
+.svg-layer {
+    opacity: 1;
+    transition: opacity 0.6s ease-in-out;
+}
+
+@media (max-width: 768px) {
+    .scrolly-panel {
+        flex-direction: column;
+        gap: 1.5rem;
+    }
+
+    .scrolly-image {
+        width: 100%;
+    }
+
+    .scrolly-text {
+        width: 100%;
+    }
+}
+
+@media (max-width: 768px) {
+    .profile {
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+    }
+
+    .profile-image {
+        width: 180px;
+        height: 180px;
+        margin-bottom: 1rem;
+    }
+
+    .profile-text {
+        max-width: 100%;
+    }
+}
