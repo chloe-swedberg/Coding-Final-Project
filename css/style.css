@@ -306,7 +306,7 @@ header {
 nav.mb-3 {
     background: #e9ecef;
     /* lighter gray */
-    padding: 0.6rem 1rem;
+    padding: 0.85rem 1rem;
 }
 
 /* Site nav headline links: remove underline, make white and uppercase */
@@ -315,7 +315,7 @@ nav.mb-3 a {
     color: #000;
     /* ensure contrast on lighter background */
     text-transform: none;
-    font-weight: 400;
+    font-weight: 700;
     letter-spacing: 0.04em;
 }
 
